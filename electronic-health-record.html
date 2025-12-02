@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Electronic Health Record (EHR) - Smart Hospital Management System">
+    <title>Electronic_Health_Record_TECH120_Fa25 | Smart HMS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">🏥</div>
+                    <div class="logo-text">Smart HMS <span>_F2</span></div>
+                </div>
+                <div class="header-badge">TECH 120 • Fall 2025/2026</div>
+            </div>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="patient-affairs.html" class="nav-link">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html" class="nav-link">Appointments</a></li>
+                    <li><a href="electronic-health-record.html" class="nav-link active">EHR</a></li>
+                    <li><a href="pharmacy-inventory.html" class="nav-link">Pharmacy</a></li>
+                    <li><a href="billing-and-accounting.html" class="nav-link">Billing</a></li>
+                    <li><a href="course-description.html" class="nav-link">Course Info</a></li>
+                    <li><a href="contact-us.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span class="breadcrumb-current">Electronic Health Record</span>
+            </div>
+            <h1>Electronic_Health_Record_TECH120_Fa25</h1>
+            <p>Secure digital storage and management of patient clinical data, medical history, and treatment records.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Module Description -->
+        <section class="section" data-animate>
+            <div class="card">
+                <div class="card-header">
+                    <h3>📁 Module Overview</h3>
+                </div>
+                <div class="card-body">
+                    <p>The <strong>Electronic Health Record (EHR)</strong> module is the clinical backbone of our Smart Hospital Management System. It provides a comprehensive, real-time digital record of patient health information that is accessible to authorized healthcare providers across the organization.</p>
+                    
+                    <h4 class="mt-4 mb-2">Key Functions:</h4>
+                    <ul style="margin-left: 1.5rem; color: var(--neutral-600);">
+                        <li><strong>Clinical Documentation:</strong> Record diagnoses, treatments, procedures, and clinical notes during patient encounters</li>
+                        <li><strong>Medical History Tracking:</strong> Maintain complete patient medical history including past illnesses, surgeries, and family history</li>
+                        <li><strong>Prescription Management:</strong> Create, track, and manage medication prescriptions with drug interaction alerts</li>
+                        <li><strong>Lab Results Integration:</strong> Receive and display laboratory test results with trend analysis</li>
+                        <li><strong>Allergy Alerts:</strong> Store and display critical patient allergy information across all modules</li>
+                        <li><strong>Clinical Decision Support:</strong> Provide evidence-based recommendations and alerts for better patient outcomes</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample EHR Data Section -->
+        <section class="section" data-animate>
+            <div class="section-header">
+                <h2>Sample EHR Snapshot</h2>
+                <div class="section-divider"></div>
+                <p>Below is a sample of electronic health record data stored in the system.</p>
+            </div>
+
+            <div class="table-container">
+                <table data-sortable>
+                    <thead>
+                        <tr>
+                            <th>Patient ID</th>
+                            <th>Latest Diagnosis</th>
+                            <th>Prescription List</th>
+                            <th>Allergies</th>
+                            <th>Last Visit Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>PAT-2025-001</strong></td>
+                            <td>Hypertension Stage 2</td>
+                            <td>Amlodipine 10mg, Lisinopril 20mg</td>
+                            <td>Penicillin</td>
+                            <td>Nov 28, 2025</td>
+                            <td><span class="badge badge-warning">Follow-up Required</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-002</strong></td>
+                            <td>Type 2 Diabetes Mellitus</td>
+                            <td>Metformin 1000mg, Glimepiride 2mg</td>
+                            <td>None Known</td>
+                            <td>Nov 25, 2025</td>
+                            <td><span class="badge badge-success">Stable</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-003</strong></td>
+                            <td>Acute Bronchitis</td>
+                            <td>Amoxicillin 500mg, Salbutamol Inhaler</td>
+                            <td>Sulfa Drugs</td>
+                            <td>Dec 1, 2025</td>
+                            <td><span class="badge badge-info">Recovering</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-004</strong></td>
+                            <td>Migraine Headache</td>
+                            <td>Sumatriptan 50mg PRN</td>
+                            <td>NSAIDs</td>
+                            <td>Nov 20, 2025</td>
+                            <td><span class="badge badge-success">Stable</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-005</strong></td>
+                            <td>Osteoarthritis (Knee)</td>
+                            <td>Celecoxib 200mg, Glucosamine 1500mg</td>
+                            <td>Codeine</td>
+                            <td>Nov 15, 2025</td>
+                            <td><span class="badge badge-warning">Follow-up Required</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-006</strong></td>
+                            <td>Annual Wellness Exam</td>
+                            <td>Vitamin D 1000 IU</td>
+                            <td>Latex</td>
+                            <td>Nov 30, 2025</td>
+                            <td><span class="badge badge-success">Healthy</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="info-box">
+                <h4>🔒 Data Security & Compliance</h4>
+                <p>All EHR data is encrypted both at rest and in transit. The system maintains comprehensive audit logs of all access and modifications, ensuring full compliance with healthcare privacy regulations and enabling complete traceability of patient record activities.</p>
+            </div>
+        </section>
+
+        <!-- System Interactions -->
+        <div class="interaction-section" data-animate>
+            <h3>🔗 System Interactions</h3>
+            <p>The EHR module is the clinical hub that connects patient care with administrative functions:</p>
+            
+            <ul class="interaction-list">
+                <li><strong>Patient Affairs:</strong> Patient demographic information from the registration module forms the foundation of each EHR record. Updates to personal information automatically sync across systems.</li>
+                <li><strong>Appointment Scheduling:</strong> When appointments are booked, EHR data helps determine consultation duration needs. Post-visit, appointment completion triggers EHR updates with visit notes and clinical findings.</li>
+                <li><strong>Pharmacy Inventory:</strong> Prescriptions entered in the EHR are transmitted directly to the pharmacy. The system checks drug interactions, dosage limits, and verifies medication availability in real-time.</li>
+                <li><strong>Billing and Accounting:</strong> Clinical procedures, diagnoses (ICD codes), and treatments documented in the EHR are automatically coded and sent to billing for accurate charge capture and insurance claims processing.</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Smart HMS_F2</h4>
+                <p style="color: var(--neutral-400); font-size: 0.9rem;">A comprehensive hospital management solution developed as part of the TECH 120 course project.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Functional Areas</h4>
+                <ul class="footer-links">
+                    <li><a href="patient-affairs.html">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html">Appointment Scheduling</a></li>
+                    <li><a href="electronic-health-record.html">Electronic Health Record</a></li>
+                    <li><a href="pharmacy-inventory.html">Pharmacy Inventory</a></li>
+                    <li><a href="billing-and-accounting.html">Billing & Accounting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="course-description.html">Course Description</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year></span> Smart Hospital Management System_F2_TECH120 | Fall 2025/2026, Section: F2</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

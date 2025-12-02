@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pharmacy Inventory - Smart Hospital Management System">
+    <title>Pharmacy_Inventory_TECH120_Fa25 | Smart HMS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">🏥</div>
+                    <div class="logo-text">Smart HMS <span>_F2</span></div>
+                </div>
+                <div class="header-badge">TECH 120 • Fall 2025/2026</div>
+            </div>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="patient-affairs.html" class="nav-link">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html" class="nav-link">Appointments</a></li>
+                    <li><a href="electronic-health-record.html" class="nav-link">EHR</a></li>
+                    <li><a href="pharmacy-inventory.html" class="nav-link active">Pharmacy</a></li>
+                    <li><a href="billing-and-accounting.html" class="nav-link">Billing</a></li>
+                    <li><a href="course-description.html" class="nav-link">Course Info</a></li>
+                    <li><a href="contact-us.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span class="breadcrumb-current">Pharmacy Inventory</span>
+            </div>
+            <h1>Pharmacy_Inventory_TECH120_Fa25</h1>
+            <p>Comprehensive medication inventory tracking, stock management, and dispensing operations.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Module Description -->
+        <section class="section" data-animate>
+            <div class="card">
+                <div class="card-header">
+                    <h3>💊 Module Overview</h3>
+                </div>
+                <div class="card-body">
+                    <p>The <strong>Pharmacy Inventory</strong> module manages all aspects of medication storage, tracking, and dispensing within the hospital. It ensures that the right medications are available when needed while minimizing waste and preventing stockouts.</p>
+                    
+                    <h4 class="mt-4 mb-2">Key Functions:</h4>
+                    <ul style="margin-left: 1.5rem; color: var(--neutral-600);">
+                        <li><strong>Inventory Tracking:</strong> Real-time monitoring of medication stock levels across all storage locations</li>
+                        <li><strong>Automated Reordering:</strong> Generate purchase orders when stock falls below defined reorder points</li>
+                        <li><strong>Expiry Management:</strong> Track medication expiration dates and alert staff before products expire</li>
+                        <li><strong>Prescription Fulfillment:</strong> Process and dispense prescriptions received from the EHR system</li>
+                        <li><strong>Drug Interaction Checking:</strong> Verify new prescriptions against patient's current medications for safety</li>
+                        <li><strong>Controlled Substance Tracking:</strong> Special handling and documentation for controlled medications</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Inventory Data Section -->
+        <section class="section" data-animate>
+            <div class="section-header">
+                <h2>Sample Inventory Records</h2>
+                <div class="section-divider"></div>
+                <p>Below is a sample of current medication inventory status in the pharmacy.</p>
+            </div>
+
+            <div class="table-container">
+                <table data-sortable>
+                    <thead>
+                        <tr>
+                            <th>Medication Name</th>
+                            <th>Category</th>
+                            <th>Stock Quantity</th>
+                            <th>Reorder Point</th>
+                            <th>Expiry Date</th>
+                            <th>Stock Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Amlodipine 10mg</strong></td>
+                            <td>Cardiovascular</td>
+                            <td>2,500 tablets</td>
+                            <td>500 tablets</td>
+                            <td>Aug 2027</td>
+                            <td><span class="badge badge-success">In Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Metformin 1000mg</strong></td>
+                            <td>Antidiabetic</td>
+                            <td>3,200 tablets</td>
+                            <td>800 tablets</td>
+                            <td>Jun 2027</td>
+                            <td><span class="badge badge-success">In Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Amoxicillin 500mg</strong></td>
+                            <td>Antibiotic</td>
+                            <td>450 capsules</td>
+                            <td>600 capsules</td>
+                            <td>Mar 2026</td>
+                            <td><span class="badge badge-warning">Low Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Salbutamol Inhaler</strong></td>
+                            <td>Respiratory</td>
+                            <td>85 units</td>
+                            <td>50 units</td>
+                            <td>Dec 2026</td>
+                            <td><span class="badge badge-success">In Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Omeprazole 20mg</strong></td>
+                            <td>Gastrointestinal</td>
+                            <td>120 capsules</td>
+                            <td>300 capsules</td>
+                            <td>Feb 2026</td>
+                            <td><span class="badge badge-danger">Critical</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Paracetamol 500mg</strong></td>
+                            <td>Analgesic</td>
+                            <td>5,000 tablets</td>
+                            <td>1,000 tablets</td>
+                            <td>Sep 2027</td>
+                            <td><span class="badge badge-success">In Stock</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Insulin Glargine</strong></td>
+                            <td>Antidiabetic</td>
+                            <td>45 vials</td>
+                            <td>30 vials</td>
+                            <td>Jan 2026</td>
+                            <td><span class="badge badge-warning">Expiring Soon</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Morphine 10mg/mL</strong></td>
+                            <td>Controlled Substance</td>
+                            <td>25 ampules</td>
+                            <td>20 ampules</td>
+                            <td>Jul 2026</td>
+                            <td><span class="badge badge-info">Controlled</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="info-box">
+                <h4>📦 Smart Inventory Alerts</h4>
+                <p>The system automatically generates alerts for low stock levels, approaching expiry dates, and unusual consumption patterns. Purchase orders can be created with a single click, streamlining the reordering process and ensuring medication availability.</p>
+            </div>
+        </section>
+
+        <!-- System Interactions -->
+        <div class="interaction-section" data-animate>
+            <h3>🔗 System Interactions</h3>
+            <p>The Pharmacy Inventory module works closely with clinical and administrative systems to ensure safe and efficient medication management:</p>
+            
+            <ul class="interaction-list">
+                <li><strong>Patient Affairs:</strong> Patient insurance information is verified before dispensing to determine co-pay amounts and coverage. Patient allergy records are checked to prevent adverse reactions.</li>
+                <li><strong>Appointment Scheduling:</strong> For patients with recurring prescriptions, the pharmacy can coordinate refill reminders with scheduled appointment dates, improving medication adherence.</li>
+                <li><strong>Electronic Health Record (EHR):</strong> Prescriptions are received directly from the EHR. Once dispensed, the pharmacy updates the EHR with dispensing details, including lot numbers and instructions given to the patient.</li>
+                <li><strong>Billing and Accounting:</strong> Medication costs and dispensing fees are automatically sent to billing. Insurance claims for prescriptions are generated with correct drug codes and pricing.</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Smart HMS_F2</h4>
+                <p style="color: var(--neutral-400); font-size: 0.9rem;">A comprehensive hospital management solution developed as part of the TECH 120 course project.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Functional Areas</h4>
+                <ul class="footer-links">
+                    <li><a href="patient-affairs.html">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html">Appointment Scheduling</a></li>
+                    <li><a href="electronic-health-record.html">Electronic Health Record</a></li>
+                    <li><a href="pharmacy-inventory.html">Pharmacy Inventory</a></li>
+                    <li><a href="billing-and-accounting.html">Billing & Accounting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="course-description.html">Course Description</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year></span> Smart Hospital Management System_F2_TECH120 | Fall 2025/2026, Section: F2</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

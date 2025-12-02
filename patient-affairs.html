@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Patient Affairs - Smart Hospital Management System">
+    <title>Patient_Affairs_TECH120_Fa25 | Smart HMS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">🏥</div>
+                    <div class="logo-text">Smart HMS <span>_F2</span></div>
+                </div>
+                <div class="header-badge">TECH 120 • Fall 2025/2026</div>
+            </div>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="patient-affairs.html" class="nav-link active">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html" class="nav-link">Appointments</a></li>
+                    <li><a href="electronic-health-record.html" class="nav-link">EHR</a></li>
+                    <li><a href="pharmacy-inventory.html" class="nav-link">Pharmacy</a></li>
+                    <li><a href="billing-and-accounting.html" class="nav-link">Billing</a></li>
+                    <li><a href="course-description.html" class="nav-link">Course Info</a></li>
+                    <li><a href="contact-us.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span class="breadcrumb-current">Patient Affairs</span>
+            </div>
+            <h1>Patient_Affairs_TECH120_Fa25</h1>
+            <p>Managing patient demographics, registration, and insurance information for comprehensive healthcare delivery.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Module Description -->
+        <section class="section" data-animate>
+            <div class="card">
+                <div class="card-header">
+                    <h3>👤 Module Overview</h3>
+                </div>
+                <div class="card-body">
+                    <p>The <strong>Patient Affairs</strong> module serves as the foundational component of our Smart Hospital Management System. It is responsible for managing all patient-related demographic and administrative information throughout their healthcare journey.</p>
+                    
+                    <h4 class="mt-4 mb-2">Key Functions:</h4>
+                    <ul style="margin-left: 1.5rem; color: var(--neutral-600);">
+                        <li><strong>Patient Registration:</strong> Capture and store new patient information including personal details, contact information, and emergency contacts</li>
+                        <li><strong>Demographic Management:</strong> Maintain accurate records of patient demographics such as age, gender, address, and nationality</li>
+                        <li><strong>Insurance Verification:</strong> Process and verify insurance information, coverage details, and policy validity</li>
+                        <li><strong>Patient ID Generation:</strong> Assign unique identifiers to each patient for seamless tracking across all system modules</li>
+                        <li><strong>Information Updates:</strong> Enable patients and staff to update personal information as needed</li>
+                        <li><strong>Document Management:</strong> Store and retrieve patient identification documents and consent forms</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Data Section -->
+        <section class="section" data-animate>
+            <div class="section-header">
+                <h2>Sample Patient Records</h2>
+                <div class="section-divider"></div>
+                <p>Below is a sample of patient demographic data stored in the Patient Affairs module.</p>
+            </div>
+
+            <div class="table-container">
+                <table data-sortable>
+                    <thead>
+                        <tr>
+                            <th>Patient ID</th>
+                            <th>Full Name</th>
+                            <th>Date of Birth</th>
+                            <th>Gender</th>
+                            <th>Insurance Provider</th>
+                            <th>Policy Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>PAT-2025-001</strong></td>
+                            <td>Ahmed Al-Rashid</td>
+                            <td>March 15, 1985</td>
+                            <td>Male</td>
+                            <td>Kuwait Insurance Company</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-002</strong></td>
+                            <td>Fatima Hassan</td>
+                            <td>July 22, 1992</td>
+                            <td>Female</td>
+                            <td>Gulf Insurance Group</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-003</strong></td>
+                            <td>Mohammed Al-Sabah</td>
+                            <td>November 8, 1978</td>
+                            <td>Male</td>
+                            <td>Warba Insurance</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-004</strong></td>
+                            <td>Sara Abdullah</td>
+                            <td>February 28, 2000</td>
+                            <td>Female</td>
+                            <td>Al Ahlia Insurance</td>
+                            <td><span class="badge badge-warning">Pending Renewal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-005</strong></td>
+                            <td>Khalid Al-Mutairi</td>
+                            <td>September 3, 1965</td>
+                            <td>Male</td>
+                            <td>Kuwait Insurance Company</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PAT-2025-006</strong></td>
+                            <td>Noura Al-Fahad</td>
+                            <td>December 10, 1988</td>
+                            <td>Female</td>
+                            <td>Self-Pay</td>
+                            <td><span class="badge badge-info">N/A</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="info-box">
+                <h4>📊 Data Security Note</h4>
+                <p>All patient information is stored securely with encryption and access controls. Only authorized personnel can view or modify patient records, ensuring compliance with healthcare data protection regulations.</p>
+            </div>
+        </section>
+
+        <!-- System Interactions -->
+        <div class="interaction-section" data-animate>
+            <h3>🔗 System Interactions</h3>
+            <p>The Patient Affairs module is central to the entire HMS ecosystem. It interacts with all other functional areas to ensure seamless patient care:</p>
+            
+            <ul class="interaction-list">
+                <li><strong>Appointment Scheduling:</strong> Patient demographic data is used when booking appointments. The scheduling system retrieves patient ID, contact information, and insurance details to confirm appointments and send reminders.</li>
+                <li><strong>Electronic Health Record (EHR):</strong> Patient registration creates the foundation for EHR records. All clinical data, diagnoses, and treatment histories are linked to the patient ID created in this module.</li>
+                <li><strong>Pharmacy Inventory:</strong> When prescriptions are issued, patient information including allergies and insurance coverage is verified against patient affairs data to ensure safe dispensing and proper billing.</li>
+                <li><strong>Billing and Accounting:</strong> Insurance verification data flows directly to billing. Coverage limits, co-pay amounts, and policy details determine how invoices are generated and claims are submitted.</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Smart HMS_F2</h4>
+                <p style="color: var(--neutral-400); font-size: 0.9rem;">A comprehensive hospital management solution developed as part of the TECH 120 course project.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Functional Areas</h4>
+                <ul class="footer-links">
+                    <li><a href="patient-affairs.html">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html">Appointment Scheduling</a></li>
+                    <li><a href="electronic-health-record.html">Electronic Health Record</a></li>
+                    <li><a href="pharmacy-inventory.html">Pharmacy Inventory</a></li>
+                    <li><a href="billing-and-accounting.html">Billing & Accounting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="course-description.html">Course Description</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year></span> Smart Hospital Management System_F2_TECH120 | Fall 2025/2026, Section: F2</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

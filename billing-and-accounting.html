@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Billing and Accounting - Smart Hospital Management System">
+    <title>Billing_and_Accounting_TECH120_Fa25 | Smart HMS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">🏥</div>
+                    <div class="logo-text">Smart HMS <span>_F2</span></div>
+                </div>
+                <div class="header-badge">TECH 120 • Fall 2025/2026</div>
+            </div>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="patient-affairs.html" class="nav-link">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html" class="nav-link">Appointments</a></li>
+                    <li><a href="electronic-health-record.html" class="nav-link">EHR</a></li>
+                    <li><a href="pharmacy-inventory.html" class="nav-link">Pharmacy</a></li>
+                    <li><a href="billing-and-accounting.html" class="nav-link active">Billing</a></li>
+                    <li><a href="course-description.html" class="nav-link">Course Info</a></li>
+                    <li><a href="contact-us.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span class="breadcrumb-current">Billing and Accounting</span>
+            </div>
+            <h1>Billing_and_Accounting_TECH120_Fa25</h1>
+            <p>Automated billing calculations, insurance claim processing, and comprehensive financial management.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Module Description -->
+        <section class="section" data-animate>
+            <div class="card">
+                <div class="card-header">
+                    <h3>💰 Module Overview</h3>
+                </div>
+                <div class="card-body">
+                    <p>The <strong>Billing and Accounting</strong> module handles all financial transactions within the hospital. From generating patient invoices to processing insurance claims and managing accounts receivable, this module ensures accurate and timely financial operations.</p>
+                    
+                    <h4 class="mt-4 mb-2">Key Functions:</h4>
+                    <ul style="margin-left: 1.5rem; color: var(--neutral-600);">
+                        <li><strong>Invoice Generation:</strong> Automatically create itemized bills based on services rendered, procedures performed, and medications dispensed</li>
+                        <li><strong>Insurance Claims Processing:</strong> Submit electronic claims to insurance providers and track claim status through approval or denial</li>
+                        <li><strong>Payment Processing:</strong> Accept and record payments via multiple methods including cash, card, and bank transfer</li>
+                        <li><strong>Financial Reporting:</strong> Generate comprehensive financial reports for management decision-making</li>
+                        <li><strong>Accounts Receivable:</strong> Track outstanding payments and manage collection activities</li>
+                        <li><strong>Cost Analysis:</strong> Analyze costs by department, procedure, and patient for better resource allocation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Financial Records Section -->
+        <section class="section" data-animate>
+            <div class="section-header">
+                <h2>Sample Financial Records</h2>
+                <div class="section-divider"></div>
+                <p>Below is a sample of patient billing and payment records in the system.</p>
+            </div>
+
+            <div class="table-container">
+                <table data-sortable>
+                    <thead>
+                        <tr>
+                            <th>Invoice ID</th>
+                            <th>Patient ID</th>
+                            <th>Total Charge</th>
+                            <th>Insurance Coverage</th>
+                            <th>Amount Due</th>
+                            <th>Payment Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>INV-2025-0421</strong></td>
+                            <td>PAT-2025-001</td>
+                            <td>KWD 185.000</td>
+                            <td>KWD 148.000 (80%)</td>
+                            <td>KWD 37.000</td>
+                            <td><span class="badge badge-success">Paid</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>INV-2025-0422</strong></td>
+                            <td>PAT-2025-002</td>
+                            <td>KWD 320.000</td>
+                            <td>KWD 256.000 (80%)</td>
+                            <td>KWD 64.000</td>
+                            <td><span class="badge badge-warning">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>INV-2025-0423</strong></td>
+                            <td>PAT-2025-003</td>
+                            <td>KWD 95.500</td>
+                            <td>KWD 71.625 (75%)</td>
+                            <td>KWD 23.875</td>
+                            <td><span class="badge badge-success">Paid</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>INV-2025-0424</strong></td>
+                            <td>PAT-2025-004</td>
+                            <td>KWD 450.000</td>
+                            <td>KWD 315.000 (70%)</td>
+                            <td>KWD 135.000</td>
+                            <td><span class="badge badge-info">Insurance Review</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>INV-2025-0425</strong></td>
+                            <td>PAT-2025-005</td>
+                            <td>KWD 275.000</td>
+                            <td>KWD 220.000 (80%)</td>
+                            <td>KWD 55.000</td>
+                            <td><span class="badge badge-danger">Overdue</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>INV-2025-0426</strong></td>
+                            <td>PAT-2025-006</td>
+                            <td>KWD 125.000</td>
+                            <td>KWD 0.000 (Self-Pay)</td>
+                            <td>KWD 125.000</td>
+                            <td><span class="badge badge-success">Paid</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>INV-2025-0427</strong></td>
+                            <td>PAT-2025-001</td>
+                            <td>KWD 55.000</td>
+                            <td>KWD 44.000 (80%)</td>
+                            <td>KWD 11.000</td>
+                            <td><span class="badge badge-success">Paid</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid grid-3 mt-4">
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h4 style="color: var(--success-green);">KWD 1,505.500</h4>
+                        <p class="mb-0" style="font-size: 0.9rem;">Total Billed (Sample)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h4 style="color: var(--primary-teal);">KWD 1,054.625</h4>
+                        <p class="mb-0" style="font-size: 0.9rem;">Insurance Claims</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body text-center">
+                        <h4 style="color: var(--accent-coral);">KWD 450.875</h4>
+                        <p class="mb-0" style="font-size: 0.9rem;">Patient Responsibility</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box mt-4">
+                <h4>📊 Revenue Cycle Management</h4>
+                <p>The billing module includes comprehensive revenue cycle management tools that track every charge from service delivery to final payment. Automated follow-ups on unpaid claims and patient balances help maximize collections while maintaining positive patient relationships.</p>
+            </div>
+        </section>
+
+        <!-- System Interactions -->
+        <div class="interaction-section" data-animate>
+            <h3>🔗 System Interactions</h3>
+            <p>The Billing and Accounting module receives data from all clinical and administrative modules to generate accurate financial records:</p>
+            
+            <ul class="interaction-list">
+                <li><strong>Patient Affairs:</strong> Patient registration data including insurance policy information, coverage limits, and co-pay percentages are retrieved to calculate patient responsibility and submit accurate insurance claims.</li>
+                <li><strong>Appointment Scheduling:</strong> Completed appointments trigger billing events. Consultation fees, procedure charges, and any additional services are automatically captured based on appointment type and duration.</li>
+                <li><strong>Electronic Health Record (EHR):</strong> Clinical documentation provides the basis for medical coding. Diagnoses (ICD codes) and procedures (CPT codes) from the EHR are used to generate compliant insurance claims and itemized patient bills.</li>
+                <li><strong>Pharmacy Inventory:</strong> Medication dispensing records flow to billing for accurate prescription charges. Drug costs, dispensing fees, and applicable insurance coverage for pharmaceuticals are calculated automatically.</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Smart HMS_F2</h4>
+                <p style="color: var(--neutral-400); font-size: 0.9rem;">A comprehensive hospital management solution developed as part of the TECH 120 course project.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Functional Areas</h4>
+                <ul class="footer-links">
+                    <li><a href="patient-affairs.html">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html">Appointment Scheduling</a></li>
+                    <li><a href="electronic-health-record.html">Electronic Health Record</a></li>
+                    <li><a href="pharmacy-inventory.html">Pharmacy Inventory</a></li>
+                    <li><a href="billing-and-accounting.html">Billing & Accounting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="course-description.html">Course Description</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year></span> Smart Hospital Management System_F2_TECH120 | Fall 2025/2026, Section: F2</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

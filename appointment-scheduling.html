@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Appointment Scheduling - Smart Hospital Management System">
+    <title>Appointment_Scheduling_TECH120_Fa25 | Smart HMS</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-top">
+                <div class="logo">
+                    <div class="logo-icon">🏥</div>
+                    <div class="logo-text">Smart HMS <span>_F2</span></div>
+                </div>
+                <div class="header-badge">TECH 120 • Fall 2025/2026</div>
+            </div>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="patient-affairs.html" class="nav-link">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html" class="nav-link active">Appointments</a></li>
+                    <li><a href="electronic-health-record.html" class="nav-link">EHR</a></li>
+                    <li><a href="pharmacy-inventory.html" class="nav-link">Pharmacy</a></li>
+                    <li><a href="billing-and-accounting.html" class="nav-link">Billing</a></li>
+                    <li><a href="course-description.html" class="nav-link">Course Info</a></li>
+                    <li><a href="contact-us.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>›</span>
+                <span class="breadcrumb-current">Appointment Scheduling</span>
+            </div>
+            <h1>Appointment_Scheduling_TECH120_Fa25</h1>
+            <p>Efficient management of doctor schedules, patient appointments, and facility resource allocation.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Module Description -->
+        <section class="section" data-animate>
+            <div class="card">
+                <div class="card-header">
+                    <h3>📅 Module Overview</h3>
+                </div>
+                <div class="card-body">
+                    <p>The <strong>Appointment Scheduling</strong> module is a critical component that manages the complex logistics of healthcare scheduling. It ensures optimal utilization of medical staff and facilities while minimizing patient wait times.</p>
+                    
+                    <h4 class="mt-4 mb-2">Key Functions:</h4>
+                    <ul style="margin-left: 1.5rem; color: var(--neutral-600);">
+                        <li><strong>Doctor Schedule Management:</strong> Define and manage physician availability, working hours, and vacation schedules</li>
+                        <li><strong>Appointment Booking:</strong> Allow patients to book, reschedule, or cancel appointments online or through staff</li>
+                        <li><strong>Facility Allocation:</strong> Manage room assignments, equipment scheduling, and operating theater bookings</li>
+                        <li><strong>Automated Reminders:</strong> Send SMS and email reminders to patients before their scheduled appointments</li>
+                        <li><strong>Wait Time Management:</strong> Track and optimize wait times to improve patient satisfaction</li>
+                        <li><strong>Conflict Resolution:</strong> Automatically detect and resolve scheduling conflicts</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sample Schedule Section -->
+        <section class="section" data-animate>
+            <div class="section-header">
+                <h2>Sample Appointment Schedule</h2>
+                <div class="section-divider"></div>
+                <p>Below is a sample of the current doctor schedule and appointment bookings.</p>
+            </div>
+
+            <div class="table-container">
+                <table data-sortable>
+                    <thead>
+                        <tr>
+                            <th>Appointment ID</th>
+                            <th>Doctor Name</th>
+                            <th>Specialty</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Room</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>APT-001</strong></td>
+                            <td>Dr. Yousef Al-Ahmad</td>
+                            <td>Cardiology</td>
+                            <td>Dec 5, 2025</td>
+                            <td>09:00 AM</td>
+                            <td>Room 201</td>
+                            <td><span class="badge badge-danger">Booked</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>APT-002</strong></td>
+                            <td>Dr. Layla Hassan</td>
+                            <td>Pediatrics</td>
+                            <td>Dec 5, 2025</td>
+                            <td>09:30 AM</td>
+                            <td>Room 105</td>
+                            <td><span class="badge badge-success">Available</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>APT-003</strong></td>
+                            <td>Dr. Omar Al-Sayed</td>
+                            <td>Orthopedics</td>
+                            <td>Dec 5, 2025</td>
+                            <td>10:00 AM</td>
+                            <td>Room 302</td>
+                            <td><span class="badge badge-danger">Booked</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>APT-004</strong></td>
+                            <td>Dr. Hana Al-Rashid</td>
+                            <td>Dermatology</td>
+                            <td>Dec 5, 2025</td>
+                            <td>10:30 AM</td>
+                            <td>Room 108</td>
+                            <td><span class="badge badge-success">Available</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>APT-005</strong></td>
+                            <td>Dr. Yousef Al-Ahmad</td>
+                            <td>Cardiology</td>
+                            <td>Dec 5, 2025</td>
+                            <td>11:00 AM</td>
+                            <td>Room 201</td>
+                            <td><span class="badge badge-warning">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>APT-006</strong></td>
+                            <td>Dr. Mona Abdullah</td>
+                            <td>Neurology</td>
+                            <td>Dec 5, 2025</td>
+                            <td>11:30 AM</td>
+                            <td>Room 405</td>
+                            <td><span class="badge badge-danger">Booked</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>APT-007</strong></td>
+                            <td>Dr. Layla Hassan</td>
+                            <td>Pediatrics</td>
+                            <td>Dec 5, 2025</td>
+                            <td>02:00 PM</td>
+                            <td>Room 105</td>
+                            <td><span class="badge badge-success">Available</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>APT-008</strong></td>
+                            <td>Dr. Faisal Al-Mutawa</td>
+                            <td>General Medicine</td>
+                            <td>Dec 5, 2025</td>
+                            <td>02:30 PM</td>
+                            <td>Room 101</td>
+                            <td><span class="badge badge-danger">Booked</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="info-box">
+                <h4>⏰ Scheduling Efficiency</h4>
+                <p>Our intelligent scheduling algorithm optimizes appointment slots based on historical data, reducing patient wait times by an average of 35% while maximizing physician productivity.</p>
+            </div>
+        </section>
+
+        <!-- System Interactions -->
+        <div class="interaction-section" data-animate>
+            <h3>🔗 System Interactions</h3>
+            <p>The Appointment Scheduling module integrates with all other system components to provide a seamless healthcare experience:</p>
+            
+            <ul class="interaction-list">
+                <li><strong>Patient Affairs:</strong> Retrieves patient contact information and insurance details when booking appointments. Validates patient registration status before confirming bookings.</li>
+                <li><strong>Electronic Health Record (EHR):</strong> When an appointment is completed, the system automatically updates the EHR with the visit record. Pre-visit, doctors can review patient history to prepare for consultations.</li>
+                <li><strong>Pharmacy Inventory:</strong> For follow-up appointments related to medication reviews, the scheduling system can access prescription history to determine appropriate consultation duration.</li>
+                <li><strong>Billing and Accounting:</strong> Each completed appointment triggers a billing event. The system passes consultation type, duration, and any procedures performed to generate accurate invoices.</li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Smart HMS_F2</h4>
+                <p style="color: var(--neutral-400); font-size: 0.9rem;">A comprehensive hospital management solution developed as part of the TECH 120 course project.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Functional Areas</h4>
+                <ul class="footer-links">
+                    <li><a href="patient-affairs.html">Patient Affairs</a></li>
+                    <li><a href="appointment-scheduling.html">Appointment Scheduling</a></li>
+                    <li><a href="electronic-health-record.html">Electronic Health Record</a></li>
+                    <li><a href="pharmacy-inventory.html">Pharmacy Inventory</a></li>
+                    <li><a href="billing-and-accounting.html">Billing & Accounting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Homepage</a></li>
+                    <li><a href="course-description.html">Course Description</a></li>
+                    <li><a href="contact-us.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span data-year></span> Smart Hospital Management System_F2_TECH120 | Fall 2025/2026, Section: F2</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
